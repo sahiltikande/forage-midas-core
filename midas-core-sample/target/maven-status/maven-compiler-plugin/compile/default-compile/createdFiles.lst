@@ -1,0 +1,8 @@
+com\jpmc\midascore\repo\TransactionRecordRepository.class
+com\jpmc\midascore\repo\UserRepository.class
+com\jpmc\midascore\domain\User.class
+com\jpmc\midascore\kafka\TransactionConsumer.class
+com\jpmc\midascore\domain\TransactionRecord.class
+com\jpmc\midascore\service\TransactionService.class
+com\jpmc\midascore\kafka\Transaction.class
+com\jpmc\midascore\MidasCoreApplication.class
